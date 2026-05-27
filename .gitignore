@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Entornos virtuales
+venv/
+env/
+.venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# MLflow local
+mlruns/
+mlartifacts/
+
+# DVC (los archivos .dvc sí se commitean)
+.dvc/cache/
+.dvc/tmp/
+
+# Modelos pesados (deben ir a DVC/MLflow, no a git)
+*.pkl
+*.joblib
+*.h5
+*.pth
+*.onnx
+models/*.bin
+
+# Datos crudos (nunca a git, siempre a DVC)
+data/raw/
+data/interim/
+data/processed/
+*.csv
+*.parquet
+*.json
+!docs/**/*.json   # excepción: ejemplos en docs sí
+
+# Logs
+logs/
+*.log
+
+# Reportes generados
+reports/drift_*.html
+reports/evaluation_*.html
+
+# Secretos (jamás a git)
+.env.local
+*.pem
+*.key
+secrets/
